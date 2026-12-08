@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel Administrativo | CARDAAP</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #111a2d;
+  padding: 30px 20px;
+}
+
+.logo {
+  color: #39d6a0;
+  font-size: 27px;
+  font-weight: bold;
+  margin-bottom: 45px;
+}
+
+.sidebar a {
+  display: block;
+  color: #bdc5d5;
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.sidebar a:hover {
+  background: #1c2940;
+  color: #39d6a0;
+}
+
+main {
+  flex: 1;
+  padding: 40px;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #bdc5d5;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1c2940;
+  padding: 25px;
+  border-radius: 13px;
+}
+
+.card h3 {
+  color: #39d6a0;
+  margin-bottom: 15px;
+}
+
+.number {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.notice {
+  margin-top: 30px;
+  background: #111a2d;
+  border: 1px solid #263752;
+  padding: 25px;
+  border-radius: 12px;
+  color: #bdc5d5;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  body { flex-direction: column; }
+  .sidebar { width: 100%; }
+  .sidebar a { display: inline-block; }
+  main { padding: 25px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+  <div class="logo">CARDAAP.</div>
+
+  <a href="index.html">Página inicial</a>
+  <a href="painel.html">Painel administrativo</a>
+  <a href="#restaurantes">Restaurantes</a>
+  <a href="#cardapios">Cardápios</a>
+  <a href="#configuracoes">Configurações</a>
+</aside>
+
+<main>
+  <h1>Painel administrativo</h1>
+  <p class="subtitle">Bem-vindo ao centro de controle do CARDAAP.</p>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Restaurantes</h3>
+      <div class="number">0</div>
+      <p>Cadastrados</p>
+    </div>
+
+    <div class="card">
+      <h3>Cardápios</h3>
+      <div class="number">0</div>
+      <p>Criados</p>
+    </div>
+
+    <div class="card">
+      <h3>Pedidos</h3>
+      <div class="number">0</div>
+      <p>Registrados</p>
+    </div>
+  </section>
+
+  <section class="notice">
+    <h3>Bem-vindo ao CARDAAP!</h3>
+    <p>
+      Este é o seu painel de administração.
+      Aqui ficará o gerenciamento dos restaurantes,
+      cardápios digitais e pedidos da plataforma.
+    </p>
+    <p>
+      Os números apresentados são demonstrativos.
+      Ainda vamos conectar o banco de dados e as funções reais.
+    </p>
+  </section>
+</main>
+
+</body>
+</html>
