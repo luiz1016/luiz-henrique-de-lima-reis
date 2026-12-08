@@ -1,0 +1,128 @@
+# cardap
+Plataforma de cardápios digitais para restaurantes
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CARDAAP | Cardápios Digitais</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+    }
+    .logo { font-size: 30px; font-weight: 900; color: #39d6a0; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      max-width: 850px;
+      margin-bottom: 25px;
+    }
+    .hero h1 span { color: #39d6a0; }
+    .hero p {
+      color: #bdc5d5;
+      font-size: 19px;
+      max-width: 620px;
+      line-height: 1.7;
+    }
+    .botao {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 17px 32px;
+      background: #39d6a0;
+      color: #07131a;
+      text-decoration: none;
+      border-radius: 9px;
+      font-weight: bold;
+    }
+    .servicos {
+      padding: 65px 8%;
+      text-align: center;
+      background: #111a2d;
+    }
+    .servicos h2 { font-size: 32px; margin-bottom: 35px; }
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: #1c2940;
+      padding: 30px;
+      border-radius: 14px;
+      width: 260px;
+    }
+    .card h3 { color: #39d6a0; margin-bottom: 12px; }
+    .card p { color: #bdc5d5; line-height: 1.6; }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #bdc5d5;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CARDAAP.</div>
+  <nav>
+    <a href="#servicos">Serviços</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Seu restaurante merece um <span>cardápio digital.</span></h1>
+  <p>
+    Criamos cardápios digitais modernos, bonitos e práticos
+    para restaurantes, hamburguerias, pizzarias e lanchonetes.
+  </p>
+  <a href="#servicos" class="botao">Conheça nossos serviços</a>
+</section>
+
+<section class="servicos" id="servicos">
+  <h2>Seu negócio em outro nível</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Cardápio digital</h3>
+      <p>Apresente seus produtos de maneira moderna e organizada.</p>
+    </div>
+    <div class="card">
+      <h3>Design profissional</h3>
+      <p>Uma apresentação bonita para valorizar seus produtos.</p>
+    </div>
+    <div class="card">
+      <h3>Acesso por QR Code</h3>
+      <p>Seus clientes acessam o cardápio pelo celular.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 CARDAAP. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
